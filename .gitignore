@@ -37,3 +37,16 @@ htmlcov/
 
 # Kubernetes
 *.kubeconfig
+# Python
+**/__pycache__/
+**/.pytest_cache/
+**/.venv/
+
+# macOS
+.DS_Store
+
+# Linux
+*~
+
+# VS Code
+.vscode/
